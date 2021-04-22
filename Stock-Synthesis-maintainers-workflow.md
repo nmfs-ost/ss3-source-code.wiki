@@ -1,0 +1,1 @@
+This page will document how issues and pull requests are managed within the stock-synthesis repository. 
