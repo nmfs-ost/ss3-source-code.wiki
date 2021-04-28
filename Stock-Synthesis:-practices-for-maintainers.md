@@ -23,6 +23,7 @@ Any member of the SS development team should feel free to respond to or open iss
 - adding applicable labels to the issues. Try to use existing ones, but new ones can be added if something is missing.
 - adding yourself as the assignee if you intend to work the issues
 - adding someone else as the assignee if it is something only they can work on (it is also fine to ask someone in the comments if they would like to be assigned if unsure)
+- searching for open, unresolved issues is facilitated by the search term "[is:issue is:open -label:resolved](https://github.com/nmfs-stock-synthesis/stock-synthesis/issues?q=is%3Aissue+is%3Aopen+-label%3Aresolved)"
 
 Communication can happen about the issue as it is being worked. Others involved in the issue should be tagged with their github usernames to increase the chance that they will see the comment.
 
@@ -61,6 +62,7 @@ Checklist for release - this can be copied and pasted into an issue.
 - [ ] Submit r4ss to CRAN (IT)
 - [ ] Submit ss3sim to CRAN (KJ)
 - [ ] Update ss-test-models reference files to the release version (KD)
+- [ ] Removed "resolved" tag from all issues that were included in the milestone for this release (KD)
 ```
 
 # Modifying or updating the ss-test-models set
