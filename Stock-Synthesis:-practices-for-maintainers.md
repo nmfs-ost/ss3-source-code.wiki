@@ -1,6 +1,6 @@
 # Stock Synthesis maintenance 
 
-This page documents practices by the SS development team regarding project management and maintenance of SS.
+This page documents practices by the SS development team regarding project management and maintenance.
 
 ## Making changes to the source code
 
@@ -27,7 +27,7 @@ Any member of the SS development team should feel free to respond to or open iss
 
 Communication can happen about the issue as it is being worked. Others involved in the issue should be tagged with their github usernames to increase the chance that they will see the comment.
 
-When work on an issue has been completed the "resolved" label should be added and it should be added to the [milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestones) for the next release (e.g., [3.30.17 milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestone/1). The issue can remain open or closed if you prefer. It should only be closed if it requires no further action or if the actions to take have been documented in another issue (e.g., if a new feature needs to be documented, an issue can be opened in the ss-documentation repository to do this. Issues connected to a milestone will be closed (if it is appropriate to do so) shortly before a release.
+When work on an issue has been completed the "resolved" label should be added and it should be added to the [milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestones) for the next release (e.g., [3.30.17 milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestone/1). The issue should remain open until all documentation is completed. This includes entries in the change log and possibly revisions to the user manual, r4ss, and the SSI. The final entry to the Issue commentary should summarize the steps taken to effect the correction or change. It should only be closed if it requires no further action or if the actions to take have been documented in another issue (e.g., if a new feature needs to be documented, an issue can be opened in the ss-documentation repository to do this. Issues connected to a milestone will be closed (if it is appropriate to do so) shortly before a release.
 
 ## Testing out versions of SS
 
@@ -37,7 +37,7 @@ Test versions of SS are available from the [build-win-basic github action](https
 
 This section is subject to change, as we have not done a release since transitioning to github.
 
-Github release will be used in addition to vlab (for now) to distribute SS executables.
+Github release will be used in addition to vlab (for now) to distribute SS executables. Evolution to release through FIT is anticipated in future.
 
 Checklist for release - this can be copied and pasted into an issue.
  
