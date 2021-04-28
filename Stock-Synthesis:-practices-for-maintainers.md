@@ -14,7 +14,7 @@ For larger changes, a feature branch should be created off of main and developme
 
 A pull request should be opened to merge the feature branch into the main branch. Before merging in, the following requirements should be met:
 - All github actions checks should be passing
-- A full jenkins model run should be done (let @k-doering-NOAA know to start the run), unless the change is not to the SS source code, but to auxilary items like github actions build jobs, documentation, adding code comments.
+- A full jenkins model run should be done (let @k-doering-NOAA know to start the run), unless the change is not to the SS source code, but to auxiliary items like github actions build jobs, documentation, adding code comments.
 - A member of the SS development team should test the feature and/or review the code. For example, this person can download the SS executable generated from the pull request and test on at least 1 model that the feature developed works as intended. 
 
 ## Maintaining issues
@@ -22,11 +22,11 @@ A pull request should be opened to merge the feature branch into the main branch
 Any member of the SS development team should feel free to respond to or open issues. Good practices are:
 - adding applicable labels to the issues. Try to use existing ones, but new ones can be added if something is missing.
 - adding yourself as the assignee if you intend to work the issues
-- adding someone else as the assignee if it is something only they can work on (it is also fine to ask someonein the comments if they would like to be assigned if unsure)
+- adding someone else as the assignee if it is something only they can work on (it is also fine to ask someone in the comments if they would like to be assigned if unsure)
 
 Communication can happen about the issue as it is being worked. Others involved in the issue should be tagged with their github usernames to increase the chance that they will see the comment.
 
-When work on an issue has been compeleted the "resolved" label should be added and it should be added to the [milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestones) for the next release (e.g., [3.30.17 milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestone/1). The issue can remain open or closed if you prefer. It should only be closed if it requires no further action or if the actions to take have been documented in another issue (e.g., if a new feature needs to be documented, an issue can be opened in the ss-documentation repository to do this. Issues connected to a milestone will be closed (if it is appropriate to do so) shortly before a release.
+When work on an issue has been completed the "resolved" label should be added and it should be added to the [milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestones) for the next release (e.g., [3.30.17 milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestone/1). The issue can remain open or closed if you prefer. It should only be closed if it requires no further action or if the actions to take have been documented in another issue (e.g., if a new feature needs to be documented, an issue can be opened in the ss-documentation repository to do this. Issues connected to a milestone will be closed (if it is appropriate to do so) shortly before a release.
 
 ## Testing out versions of SS
 
@@ -72,7 +72,7 @@ The model set for testing SS is available in the [ss-test-models repository mode
 
 To  update a model, the following steps should be done:
 1. clone the repo locally to get the original model files
-2. Make the model changes and run with the last "good" vesrion of SS (default to the last release unless there is a reason not to).
+2. Make the model changes and run with the last "good" version of SS (default to the last release unless there is a reason not to).
 3. commit the new model input files and reference model output files to the repository
 4. Push up the changes to the main branch of ss-test-models
 5. run the build-no-est job manually on the main branch of the stock-synthesis to see if the main branch is still passing with the new model changes. If not, more investigation into whether this is a problem with SS or the model will be needed.
