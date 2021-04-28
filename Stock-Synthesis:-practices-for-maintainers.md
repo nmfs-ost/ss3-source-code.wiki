@@ -1,6 +1,6 @@
-# Stock Synthesis maintainence 
+# Stock Synthesis maintenance 
 
-This page documents practices by the SS development team regarding project management and maintainence of SS.
+This page documents practices by the SS development team regarding project management and maintenance of SS.
 
 ## Making changes to the source code
 
