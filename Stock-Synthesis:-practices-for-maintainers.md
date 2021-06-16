@@ -81,3 +81,17 @@ To  update a model, the following steps should be done:
 
 Upon each release, the reference model output files should be updated to that release. KD has a script to do this.
 
+# Posting a fix to a release
+
+If a bug with the release version of Stock Synthesis is found and deemed widespread enough, a fix version of the executable will be compiled and posted. Note that this is an experimental exe and may include new features, so users probably should err on the side of using the release.
+
+Checklist for compiling and posting a fix:
+- [ ] Check all github actions are passing.
+- [ ] Check version info is correct. Convention is 3.30.release_numbers.fix_numbers
+- [ ] Run github actions build-win, build-mac, build-centos
+- [ ] Download the artifacts from the github actions and rename if needed (follow conventions of last release). Should be 6 total binaries.
+- [ ] Upload the artifacts to the fixes folder on vlab. Is within the [latest executables](https://vlab.noaa.gov/web/stock-synthesis/document-library/-/document_library/0LmuycloZeIt/view/5042555) folder.
+- [ ] Update the change log text document for the fixes (located on vlab) added to the new fixes executable.
+- [ ] tag the repository with a lightweight tag. Tag should be named v3.30.release.fix, e.g., v3.30.17.01.
+- [ ] Communicate to users about the fix (specifically, the folks who discovered the issue).
+
