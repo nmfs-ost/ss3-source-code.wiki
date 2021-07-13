@@ -63,6 +63,7 @@ Checklist for release - this can be copied and pasted into an issue.
 - [ ] Submit ss3sim to CRAN (KJ)
 - [ ] Update ss-test-models reference files to the release version (KD)
 - [ ] Removed "resolved" tag from all issues that were included in the milestone for this release (KD)
+- [ ] After release announced, note the release as the "latest news" on the Stock Synthesis vlab homepage and in the announcements page.
 ```
 
 # Modifying or updating the ss-test-models set
