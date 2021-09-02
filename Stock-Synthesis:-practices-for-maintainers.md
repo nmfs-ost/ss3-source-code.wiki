@@ -58,6 +58,8 @@ Checklist for release - this can be copied and pasted into an issue.
 - [ ] Change log updated on vlab community (KD)
 - [ ] SS manual updated and tagged in repo (CW)
 - [ ] Updated SS manual added to vlab (KD or CW)
+- [ ] Upload prerelease to Github
+- [ ] Make changes to SS if any bugs caught in prerelease
 - [ ] Exe and .tpl archived on Google drive (RM)
 - [ ] OSX and linux exes built (KD)
 - [ ] All exes added to vlab (KD)
