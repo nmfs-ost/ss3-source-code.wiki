@@ -15,15 +15,22 @@ For larger changes, a feature branch should be created off of main and developme
 A pull request should be opened to merge the feature branch into the main branch. Before merging in, the following requirements should be met:
 - All github actions checks should be passing
 - A full jenkins model run should be done (let @k-doering-NOAA know to start the run), unless the change is not to the SS source code, but to auxiliary items like github actions build jobs, documentation, adding code comments.
-- A member of the SS development team should test the feature and/or review the code. For example, this person can download the SS executable generated from the pull request and test on at least 1 model that the feature developed works as intended. 
+- A member of the SS development team should test the feature and/or review the code. For example, this person can download the SS executable generated from the pull request and test on at least 1 model that the feature developed works as intended.
+- Once the reviewer is satisfied that the code is working as expected, the feature branch can be merged into the main branch and deleted. The issue can be marked as "Resolved" (and double check that the issue was added to the correct milestone)
 
 ## Maintaining issues
 
 Any member of the SS development team should feel free to respond to or open issues. Good practices are:
+- When new issues come in, they should be labeled either as bug or new request (If they fit these categores)
+- New requests should be checked against current issues for duplication.
+- Modify the titles when the issue is not made clear with the title.
+- New requests may be added to "wishlist" and moved from new request if they are high priority
+- Bugs should get assigned immediately to the upcoming milestone, because they are of high priority to address.
 - adding applicable labels to the issues. Try to use existing ones, but new ones can be added if something is missing.
 - adding yourself as the assignee if you intend to work the issues
 - adding someone else as the assignee if it is something only they can work on (it is also fine to ask someone in the comments if they would like to be assigned if unsure)
 - searching for open, unresolved issues is facilitated by the search term "[is:issue is:open -label:resolved](https://github.com/nmfs-stock-synthesis/stock-synthesis/issues?q=is%3Aissue+is%3Aopen+-label%3Aresolved)"
+- Note that Rick will assign the label "On Rick's Workbench" or "In progress" (these are synonomous) when working an issue
 
 Communication can happen about the issue as it is being worked. Others involved in the issue should be tagged with their github usernames to increase the chance that they will see the comment.
 
