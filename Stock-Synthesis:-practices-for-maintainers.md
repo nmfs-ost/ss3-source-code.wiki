@@ -74,6 +74,13 @@ Checklist for release - this can be copied and pasted into an issue.
 - [ ] Removed "resolved" tag from all issues that were included in the milestone for this release (KD)
 - [ ] After release announced, note the release as the "latest news" on the Stock Synthesis vlab homepage and in the announcements page.
 ```
+## Tag naming conventions in the stock-synthesis repository
+
+- For a prerelease: v3.30.release_numbers-prerel, e.g., v3.30.18-prerel, where the release of 18 is to come shortly.
+- For a release: v3.30.release_numbers, e.g., v3.30.18
+- For a fix: v3.30.release_numbers.fix_numbers, e.g., v3.30.18.01, where .18 was the last release to happen.
+
+These versions will be included in Stock Synthesis, added in by gh actions. Note that for untagged commits, the version in stock synthesis will be 3.30.release_numbers.beta, where release_numbers (e.g., 18) is the last release that has happened.
 
 # Modifying or updating the ss-test-models set
 
