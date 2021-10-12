@@ -73,6 +73,7 @@ Checklist for release - this can be copied and pasted into an issue.
 - [ ] Update ss-test-models reference files to the release version (KD)
 - [ ] Removed "resolved" tag from all issues that were included in the milestone for this release (KD)
 - [ ] After release announced, note the release as the "latest news" on the Stock Synthesis vlab homepage and in the announcements page.
+- [ ] Update the practices for maintainers
 ```
 ## Tag naming conventions in the stock-synthesis repository
 
