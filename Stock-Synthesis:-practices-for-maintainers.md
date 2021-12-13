@@ -49,31 +49,34 @@ Github release will be used in addition to vlab (for now) to distribute SS execu
 Checklist for release - this can be copied and pasted into an issue.
  
 ```
+## Checklist for before prerelease
 - [ ] SS testing and debugging completed (IT or KD)
 - [ ] r4ss updated (IT)
-- [ ] code committed and tagged in repo (RM)
-- [ ] examples updated and added to vlab (KD)
 - [ ] Helper spreadsheets updated (KD)
-- [ ] Helper spreadsheets added to vlab (KD)
-- [ ] Change log updated on vlab community (KD)
-- [ ] SS manual updated and tagged in repo (CW)
-- [ ] Updated SS manual added to vlab (KD or CW)
-- [ ] Upload prerelease to Github
-- [ ] Make changes to SS if any bugs caught in prerelease
-- [ ] Exe and .tpl archived on Google drive (RM)
-- [ ] OSX and linux exes built (KD)
-- [ ] All exes added to vlab (KD)
-- [ ] All exes added to github releases (KD)
-- [ ] Upload 3.30.16 .tpl to vlab (KD)
 - [ ] Put together release announcement (RM or KD)
-- [ ] Send out release announcement msg (RM)
+- [ ] code committed and tagged in repo as v3.30.18-prerel (RM)
+- [ ] prerelease exes built (KD)
+- [ ] All exes added to github releases as v3.30.19-prerel (KD)
+- [ ] Announce prerelease (RM) (Not sure if we want to provide release notes at this time?? Perhaps.)
+
+## Checklist for before release
+- [ ] SS manual updated and tagged in repo (CW)
+- [ ] SS manual added to a github release (KD or CW)
 - [ ] SS GUI updated (NS)
-- [ ] Submit r4ss to CRAN (IT)
-- [ ] Submit ss3sim to CRAN (KJ)
+- [ ] Make changes to SS if any bugs caught in prerelease
+- [ ] code committed and tagged in repo as v3.30.19 (RM)
+- [ ] Release exes built (KD)
+- [ ] Exe and .tpl archived on Google drive (KD)
+- [ ] Change log updated in Stock Synthesis repo (KD)
+- [ ] All exes added to github releases as v3.30.19 (KD)
+- [ ] Add GUI to vlab (KD)
+- [ ] Send out release announcement msg (RM)
+
+## Checklist for after release
+- [ ] examples updated in user-examples repo (KD)
 - [ ] Update ss-test-models reference files to the release version (KD)
-- [ ] Removed "resolved" tag from all issues that were included in the milestone for this release (KD)
-- [ ] After release announced, note the release as the "latest news" on the Stock Synthesis vlab homepage and in the announcements page.
-- [ ] Update the practices for maintainers
+- [ ] Removed "resolved" tag and close all issues worked in the milestone for this release (KD)
+- [ ] Move unworked 3.30.19 issues to the 3.30.20 milestone (KD)
 ```
 ## Tag naming conventions in the stock-synthesis repository
 
