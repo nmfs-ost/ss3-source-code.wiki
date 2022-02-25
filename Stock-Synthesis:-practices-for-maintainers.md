@@ -86,6 +86,20 @@ Checklist for release - this can be copied and pasted into an issue.
 
 These versions will be included in Stock Synthesis, added in by gh actions. Note that for untagged commits, the version in stock synthesis will be 3.30.release_numbers.beta, where release_numbers (e.g., 18) is the last release that has happened.
 
+## How to push a local tag up to github
+
+All commands should be done from the command line.
+1. Make sure your local branch is even with the main branch (use `git fetch` followed by `git merge --ff-only` to catch up. Then, use `git status`. The status should be:
+
+```
+On branch main
+Your branch is up to date with 'origin/main'.
+Nothing to commit, working tree clean
+```
+
+2. Add a lightweight tag locally using `git tag my-tag-name`, replacing my-tag-name with the appropriate convention (e.g., v3.30.19 for the .19 release)
+3. Push the tag up to github by using `git push origin my-tag-name`.
+
 # Modifying or updating the ss-test-models set
 
 The model set for testing SS is available in the [ss-test-models repository models folder](https://github.com/nmfs-stock-synthesis/ss-test-models/tree/main/models). This is used by the Jenkins job that does full model runs, as well as by the build-no-est github action job. Each subfolder contains models for a different SS model, including:
