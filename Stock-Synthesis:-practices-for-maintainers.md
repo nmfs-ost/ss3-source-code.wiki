@@ -120,11 +120,10 @@ If a bug with the release version of Stock Synthesis is found and deemed widespr
 
 Checklist for compiling and posting a fix:
 - [ ] Check all github actions are passing.
-- [ ] Check version info is correct. Convention is 3.30.release_numbers.fix_numbers
-- [ ] Run github actions build-win, build-mac, build-centos
-- [ ] Download the artifacts from the github actions and rename if needed (follow conventions of last release). Should be 6 total binaries.
-- [ ] Upload the artifacts to the fixes folder on vlab. Is within the [latest executables](https://vlab.noaa.gov/web/stock-synthesis/document-library/-/document_library/0LmuycloZeIt/view/5042555) folder.
-- [ ] Update the change log text document for the fixes (located on vlab) added to the new fixes executable.
-- [ ] tag the repository with a lightweight tag. Tag should be named v3.30.release.fix, e.g., v3.30.17.01.
+- [ ] Update the stock-synthesis change log.
+- [ ] tag the repository with a lightweight tag. Tag should be named v3.30.release.fix, e.g., v3.30.17.01. This must be done before compiling.
+- [ ] Run github actions call-build-ss3 to compile the executables
+- [ ] Download the artifacts from the github actions run. Should be 6 total binaries. Confirm the version info is correct in the ss.tpl file downloaded with the binaries.
+- [ ] Upload the artifacts to a new github release associated with the tag created.
 - [ ] Communicate to users about the fix (specifically, the folks who discovered the issue).
 
