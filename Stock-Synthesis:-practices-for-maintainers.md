@@ -50,33 +50,31 @@ Checklist for release - this can be copied and pasted into an issue.
  
 ```
 ## Checklist for before prerelease
-- [ ] SS testing and debugging completed (IT or KD)
+- [ ] SS testing and debugging completed (KD)
 - [ ] r4ss updated (IT)
-- [ ] Helper spreadsheets updated (KD)
-- [ ] Put together release announcement (RM or KD)
-- [ ] code committed and tagged in repo as v3.30.18-prerel (RM)
-- [ ] prerelease exes built (KD)
-- [ ] All exes added to github releases as v3.30.19-prerel (KD)
-- [ ] Announce prerelease (RM) (Not sure if we want to provide release notes at this time?? Perhaps.)
+- [ ] Put together pre-release announcement (RM or KD)
+- [ ] code committed and tagged in repo as v3.30.20-prerel (KD)
+- [ ] All exes added to github releases as v3.30.20-prerel (KD)
+- [ ] Announce prerelease (RM)
 
 ## Checklist for before release
-- [ ] SS manual updated and tagged in repo (CW)
-- [ ] SS manual added to a github release (KD or CW)
-- [ ] SS GUI updated (NS)
-- [ ] Make changes to SS if any bugs caught in prerelease
-- [ ] code committed and tagged in repo as v3.30.19 (RM)
-- [ ] Release exes built (KD)
-- [ ] Exe and .tpl archived on Google drive (KD)
+- [ ] Manual updated and tagged in repo (CW)
+- [ ] Manual added to a github release, include attaching a pdf version (KD or CW)
+- [ ] Manual release version on website updated once pdf and html built (KD)
+- [ ] SSI updated (NS)
+- [ ] Make changes to SS3 if any bugs caught in prerelease
 - [ ] Change log updated in Stock Synthesis repo (KD)
+- [ ] Code committed and tagged in repo as v3.30.20 (KD)
+- [ ] Exe and .tpl archived on Google drive (KD)
 - [ ] All exes added to github releases as v3.30.19 (KD)
 - [ ] Add GUI to vlab (KD)
 - [ ] Send out release announcement msg (RM)
 
 ## Checklist for after release
-- [ ] examples updated in user-examples repo (KD)
-- [ ] Update ss-test-models reference files to the release version (KD)
+- [ ] examples updated in user-examples repo using [this script](https://github.com/nmfs-stock-synthesis/user-examples/blob/main/R/update_examples.R) (KD)
+- [ ] Update ss-test-models reference files to the release version using [this update script](https://github.com/nmfs-stock-synthesis/test-models/blob/main/.github/r_scripts/update_ref_files.R) (KD)
 - [ ] Removed "resolved" tag and close all issues worked in the milestone for this release (KD)
-- [ ] Move unworked 3.30.19 issues to the 3.30.20 milestone (KD)
+- [ ] Move unworked issues for the release milestone to the next milestone (KD)
 ```
 ## Tag naming conventions in the stock-synthesis repository
 
