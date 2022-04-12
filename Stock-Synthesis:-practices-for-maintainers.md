@@ -1,50 +1,47 @@
 # Stock Synthesis maintenance 
 
-This page documents practices by the SS development team regarding project management and maintenance.
+This page documents practices by the SS3 development team regarding project management and maintenance.
 
 ## Making changes to the source code
 
-The default branch is main and is the current "working" version of Stock Synthesis building up to the next release. It should be passing all checks on github as well as the model runs on Jenkins.
+The default branch is main and is the current "working" version of Stock Synthesis building up to the next release. It should be passing all checks on github actions.
 
 Small changes that are very unlikely to change Stock Synthesis model results (e.g., editing readmes, updating a few words in a warning message) may be pushed directly to the main branch.
 
-For larger changes, a feature branch should be created off of main and development should be done in the feature branch. Please [open an issue](#maintaining-issues) and assign yourself to it to communicate to the SS development team and the SS community regarding the issue. When ready to merge in the work, a [pull request](#submitting-a-pull-request) should be used.
+For larger changes, a feature branch should be created off of main and development should be done in the feature branch. Please [open an issue](#maintaining-issues) and assign yourself to it to communicate to the SS3 development team and the SS3 community regarding the issue. When ready to merge in the work, a [pull request](#submitting-a-pull-request) should be used.
 
 ## Submitting a pull request
 
 A pull request should be opened to merge the feature branch into the main branch. Before merging in, the following requirements should be met:
 - All github actions checks should be passing
-- A full jenkins model run should be done (let @k-doering-NOAA know to start the run), unless the change is not to the SS source code, but to auxiliary items like github actions build jobs, documentation, adding code comments.
-- A member of the SS development team should test the feature and/or review the code. For example, this person can download the SS executable generated from the pull request and test on at least 1 model that the feature developed works as intended.
-- Once the reviewer is satisfied that the code is working as expected, the feature branch can be merged into the main branch and deleted. The issue can be marked as "Resolved" (and double check that the issue was added to the correct milestone)
+- A member of the SS3 development team should test the feature and/or review the code. For example, this person can download the SS3 executable generated from the pull request and test on at least 1 model that the feature developed works as intended. They should also review every line on the code and feel free to as for changes as needed.
+- Once the reviewer is satisfied that the code is working as expected, the feature branch can be merged into the main branch and deleted. The issue can be marked as "Resolved" and should be added to the next release milestone to ensure it will be documented.
 
 ## Maintaining issues
 
-Any member of the SS development team should feel free to respond to or open issues. Good practices are:
+Any member of the SS3 development team should feel free to respond to or open issues. Good practices are:
 - When new issues come in, they should be labeled either as bug or new request (If they fit these categores)
 - New requests should be checked against current issues for duplication.
-- Modify the titles when the issue is not made clear with the title.
+- Make the title as clear as possible to highlight what the issue is
 - New requests may be added to "wishlist" and moved from new request if they are high priority
 - Bugs should get assigned immediately to the upcoming milestone, because they are of high priority to address.
-- adding applicable labels to the issues. Try to use existing ones, but new ones can be added if something is missing.
-- adding yourself as the assignee if you intend to work the issues
-- adding someone else as the assignee if it is something only they can work on (it is also fine to ask someone in the comments if they would like to be assigned if unsure)
+- add applicable labels to the issues. Try to use existing ones, but new ones can be added if something is missing.
+- add yourself as the assignee if you intend to work an issue
+- add someone else as the assignee if it is something only they can work on (it is also fine to ask someone in the comments if they would like to be assigned if unsure)
 - searching for open, unresolved issues is facilitated by the search term "[is:issue is:open -label:resolved](https://github.com/nmfs-stock-synthesis/stock-synthesis/issues?q=is%3Aissue+is%3Aopen+-label%3Aresolved)"
 - Note that Rick will assign the label "On Rick's Workbench" or "In progress" (these are synonomous) when working an issue
 
 Communication can happen about the issue as it is being worked. Others involved in the issue should be tagged with their github usernames to increase the chance that they will see the comment.
 
-When work on an issue has been completed the "resolved" label should be added and it should be added to the [milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestones) for the next release (e.g., [3.30.17 milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestone/1)). The issue should remain open until all documentation is completed. This includes entries in the change log and possibly revisions to the user manual, r4ss, and the SSI. The final entry to the Issue commentary should summarize the steps taken to effect the correction or change. It should only be closed if it requires no further action or if the actions to take have been documented in another issue (e.g., if a new feature needs to be documented, an issue can be opened in the ss-documentation repository to do this. Issues connected to a milestone will be closed (if it is appropriate to do so) shortly before a release.
+When work on an issue has been completed ,the "resolved" label should be added and it should be added to the [milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestones) for the next release (e.g., [3.30.17 milestone](https://github.com/nmfs-stock-synthesis/stock-synthesis/milestone/1)). The issue should remain open until all documentation is completed. This includes entries in the change log and possibly revisions to the user manual, r4ss, and the SSI. The final entry to the Issue commentary should summarize the steps taken to effect the correction or change. It should only be closed if it requires no further action or if the actions to take have been documented in another issue (e.g., if a new feature needs to be documented, an issue can be opened in the doc repository to do this. Issues connected to a milestone will be closed (if it is appropriate to do so) shortly before a release.
 
-## Testing out versions of SS
+## Testing out versions of SS3
 
-Test versions of SS are available from the [build-win-basic github action](https://github.com/nmfs-stock-synthesis/stock-synthesis/actions/workflows/build-win-basic.yml). Download the artifact to get a version of SS from the desired run to test out locally. More details are available in the [compiling SS notes section on github actions](https://docs.google.com/document/d/1wZBmxXKu2p9eM7AA0srjK4dTa47qrwOn7bWuBQF_c_s/edit?usp=sharing).
+Test versions of SS3 are available from the call-build-ss3 job. Download the artifact to get a version of SS3 from the desired run to test out locally. More details are available in the [compiling SS3 notes section on github actions](https://docs.google.com/document/d/1wZBmxXKu2p9eM7AA0srjK4dTa47qrwOn7bWuBQF_c_s/edit?usp=sharing).
 
 ## Releases
 
-This section is subject to change, as we have not done a release since transitioning to github.
-
-Github release will be used in addition to vlab (for now) to distribute SS executables. Evolution to release through FIT is anticipated in future.
+We use Github Releases to distribute executables.
 
 Checklist for release - this can be copied and pasted into an issue.
  
@@ -98,21 +95,21 @@ Nothing to commit, working tree clean
 2. Add a lightweight tag locally using `git tag my-tag-name`, replacing my-tag-name with the appropriate convention (e.g., v3.30.19 for the .19 release)
 3. Push the tag up to github by using `git push origin my-tag-name`.
 
-# Modifying or updating the ss-test-models set
+# Modifying or updating the test-models set
 
-The model set for testing SS is available in the [ss-test-models repository models folder](https://github.com/nmfs-stock-synthesis/ss-test-models/tree/main/models). This is used by the Jenkins job that does full model runs, as well as by the build-no-est github action job. Each subfolder contains models for a different SS model, including:
+The model set for testing SS3 is available in the [test-models repository models folder](https://github.com/nmfs-stock-synthesis/test-models/tree/main/models). call-run-ss3-with-est and call-run-ss3-with-no-est github action job. Each subfolder contains models for a different SS3 model, including:
 
 1. Model input files (starter, data, control, forecast, and optionally weight at age).
 2. Reference model output files (ss.par, warnings.sso, and ss_summary.sso). This is what we consider to be a "good" run of the model and what we want to test against. Typically, this is the last release, unless there have been changes since the release that means a more recent version of the model is more reliable.
 
 To  update a model, the following steps should be done:
 1. clone the repo locally to get the original model files
-2. Make the model changes and run with the last "good" version of SS (default to the last release unless there is a reason not to).
+2. Make the model changes and run with the last "good" version of SS3 (default to the last release unless there is a reason not to).
 3. commit the new model input files and reference model output files to the repository
-4. Push up the changes to the main branch of ss-test-models
+4. Push up the changes to the main branch of test-models
 5. run the build-no-est job manually on the main branch of the stock-synthesis to see if the main branch is still passing with the new model changes. If not, more investigation into whether this is a problem with SS or the model will be needed.
 
-Upon each release, the reference model output files should be updated to that release. KD has a script to do this.
+Upon each release, the reference model output files should be updated to that release using [this script](https://github.com/nmfs-stock-synthesis/test-models/blob/main/.github/r_scripts/update_ref_files.R)
 
 # Posting a fix to a release
 
