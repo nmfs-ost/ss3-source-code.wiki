@@ -16,7 +16,7 @@ We use [github flow](https://guides.github.com/introduction/flow/)
 
 The default branch is main and is the current "working" version of Stock Synthesis building up to the next release. It should be passing all checks on github. Small changes that are very unlikely to change Stock Synthesis model results (e.g., editing readmes, updating a few words in a warning message) may be pushed directly to the main branch.
 
-For larger changes, an issue should be opened and assigned to the author to communicate to the SS development team and the SS community the issue. Next, a feature branch should be created off of main and development should be done in the feature branch. When ready to merge in the work to main, a pull request should be used.
+For larger changes, an issue should be opened and assigned to the author to communicate to the SS3 development team and the SS3 community the issue. Next, a feature branch should be created off of main and development should be done in the feature branch. When ready to merge in the work to main, a pull request should be used.
 
 # Submitting a pull request
 
