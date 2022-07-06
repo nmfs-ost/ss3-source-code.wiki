@@ -6,30 +6,27 @@ This page documents practices by the SS3 development team regarding project mana
 
 The default branch is main and is the current "working" version of Stock Synthesis building up to the next release. It should be passing all checks on github actions.
 
-Small changes that are very unlikely to change Stock Synthesis model results (e.g., editing readmes, updating a few words in a warning message) may be pushed directly to the main branch.
-
-For larger changes, a feature branch should be created off of main and development should be done in the feature branch. Please [open an issue](#maintaining-issues) and assign yourself to it to communicate to the SS3 development team and the SS3 community regarding the issue. When ready to merge in the work, a [pull request](#submitting-a-pull-request) should be used.
+A feature branch should be created off of main and development should be done in the feature branch. Please [open an issue](#maintaining-issues) and assign yourself to it to communicate to the SS3 development team and the SS3 community regarding the issue. When ready to merge in the work, a [pull request](#submitting-a-pull-request) must be used.
 
 ## Submitting a pull request
 
 A pull request should be opened to merge the feature branch into the main branch. Before merging in, the following requirements should be met:
 - All github actions checks should be passing
-- A member of the SS3 development team should test the feature and/or review the code. For example, this person can download the SS3 executable generated from the pull request and test on at least 1 model that the feature developed works as intended. They should also review every line on the code and feel free to as for changes as needed.
+- A member of the SS3 development team should test the feature and/or review the code. For example, this person can download the SS3 executable generated from the pull request and test on at least 1 model that the feature developed works as intended. They should also review every line on the code and feel free to as for changes as needed. Note that the main branch is protected, which means in this case that all changes must be submitted as pull request and at least 1 person must approve the changes before the code can be merged in.
 - Once the reviewer is satisfied that the code is working as expected, the feature branch can be merged into the main branch and deleted. The issue can be marked as "Resolved" and should be added to the next release milestone to ensure it will be documented.
 
 ## Maintaining issues
 
 Any member of the SS3 development team should feel free to respond to or open issues. Good practices are:
-- When new issues come in, they should be labeled either as bug or new request (If they fit these categores)
+- When new issues come in, they should be labeled either as bug or new request (If they fit these categories)
 - New requests should be checked against current issues for duplication.
 - Make the title as clear as possible to highlight what the issue is
-- New requests may be added to "wishlist" and moved from new request if they are high priority
+- New requests should be added to the ss3-issue-triage board and can be ranked by time and priority there.
 - Bugs should get assigned immediately to the upcoming milestone, because they are of high priority to address.
 - add applicable labels to the issues. Try to use existing ones, but new ones can be added if something is missing.
 - add yourself as the assignee if you intend to work an issue
 - add someone else as the assignee if it is something only they can work on (it is also fine to ask someone in the comments if they would like to be assigned if unsure)
 - searching for open, unresolved issues is facilitated by the search term "[is:issue is:open -label:resolved](https://github.com/nmfs-stock-synthesis/stock-synthesis/issues?q=is%3Aissue+is%3Aopen+-label%3Aresolved)"
-- Note that Rick will assign the label "On Rick's Workbench" or "In progress" (these are synonomous) when working an issue
 
 Communication can happen about the issue as it is being worked. Others involved in the issue should be tagged with their github usernames to increase the chance that they will see the comment.
 
@@ -113,14 +110,14 @@ Upon each release, the reference model output files should be updated to that re
 
 # Posting a fix to a release
 
-If a bug with the release version of Stock Synthesis is found and deemed widespread enough, a fix version of the executable will be compiled and posted. Note that this is an experimental exe and may include new features, so users probably should err on the side of using the release.
+If a bug with the release version of Stock Synthesis is found and deemed widespread enough, a fix version of the executable will be compiled and posted to github releases. Note that this is an experimental exe and may include new features, so users probably should err on the side of using the release.
 
 Checklist for compiling and posting a fix:
 - [ ] Check all github actions are passing.
 - [ ] Update the stock-synthesis change log.
 - [ ] tag the repository with a lightweight tag. Tag should be named v3.30.release.fix, e.g., v3.30.17.01. This must be done before compiling.
 - [ ] Run github actions call-build-ss3 to compile the executables
-- [ ] Download the artifacts from the github actions run. Should be 6 total binaries. Confirm the version info is correct in the ss.tpl file downloaded with the binaries.
+- [ ] Download the artifacts from the github actions run. Should be 4 total binaries. Confirm the version info is correct in the ss.tpl file downloaded with the binaries.
 - [ ] Upload the artifacts to a new github release associated with the tag created.
 - [ ] Communicate to users about the fix (specifically, the folks who discovered the issue).
 
