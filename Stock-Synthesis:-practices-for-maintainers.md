@@ -40,7 +40,7 @@ Test versions of SS3 are available from the call-build-ss3 job. Download the art
 
 We use Github Releases to distribute executables.
 
-When a new release is coming up, open a new issue and select the "SS3 release checklist option" which uses the release checklist template [here](https://github.com/nmfs-stock-synthesis/stock-synthesis/blob/main/.github/ISSUE_TEMPLATE/ss3-release-template.md)
+When a new release is coming up, open a new issue and select the "SS3 release checklist option" which uses the release checklist template [here](https://github.com/nmfs-stock-synthesis/stock-synthesis/blob/main/.github/ISSUE_TEMPLATE/ss3-release-template.md).
 
 ## Tag naming conventions in the stock-synthesis repository
 
@@ -78,7 +78,7 @@ To update a model, the following steps should be done:
 4. Push up the changes to the main branch of test-models
 5. run the build-no-est job manually on the main branch of the stock-synthesis to see if the main branch is still passing with the new model changes. If not, more investigation into whether this is a problem with SS or the model will be needed.
 
-Upon each release, the reference model output files should be updated to that release by manually running [this github action](https://github.com/nmfs-stock-synthesis/test-models/actions/workflows/update-ss3-models.yml)
+Upon each release, the reference model output files should be updated to that release by manually running [this github action](https://github.com/nmfs-stock-synthesis/test-models/actions/workflows/update-ss3-models.yml).
 
 # Posting a fix to a release
 
